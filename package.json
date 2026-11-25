@@ -1,0 +1,24 @@
+{
+  "name": "hugolify-theme-icons-bootstrap",
+  "version": "0.0.0",
+  "homepage": "https://www.hugolify.io",
+  "repository": "https://github.com/hugolify/hugolify-theme-icons-bootstrap",
+  "bugs": {
+    "url": "https://github.com/hugolify/hugolify-theme-icons-bootstrap/issues"
+  },
+  "author": {
+    "email": "sebousan@gmail.com",
+    "name": "Sébastien Moulène",
+    "url": "https://www.sebastienmoulene.com/"
+  },
+  "keywords": [
+    "hugolify",
+    "hugo",
+    "icon",
+    "bootstrap-icons"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@hugolify/prettier-config": "^0.3.1"
+  }
+}

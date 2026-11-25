@@ -1,0 +1,21 @@
+module:
+
+  mounts:
+    # Local assets add to the imported Bootstrap Icons below: aliases of the
+    # names the Hugolify themes call directly (map-pin, contact-round), which
+    # Bootstrap Icons draws under other names. They only matter when Bootstrap
+    # Icons is the default set (params.icons.set: bootstrap). See README.
+    - source: assets
+      target: assets
+
+  imports:
+
+    # Bootstrap Icons. Mounted to assets/icons/bootstrap, the folder of the set
+    # named "bootstrap": "bootstrap:name" resolves here, and so do names written
+    # without a prefix when a site sets params.icons.set to bootstrap.
+    # Its <name>-fill icons serve solid: (hugolify-theme-icons >= v1.8.0).
+    - path: github.com/twbs/icons
+      ignoreConfig: true
+      mounts:
+        - source: icons
+          target: assets/icons/bootstrap
