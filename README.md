@@ -16,9 +16,12 @@ imports:
 
 Requires hugolify-theme-icons v1.8.0 or later.
 
-For sites styled by hugolify-theme-design-system. A site on hugolify-theme-bootstrap
-already has Bootstrap Icons as a webfont, with its own `.icon` class: don't add
-this module there.
+For sites styled by hugolify-theme-design-system or hugolify-theme-bootstrap. On
+hugolify-theme-bootstrap 1.37.0 and later, made the default set, it takes over
+from the Bootstrap Icons webfont the module served up to 1.36, with the same
+drawings and names (see [As the default set](#as-the-default-set)). Don't add it
+to hugolify-theme-bootstrap 1.36 or earlier: the webfont's `.icon` class would
+collide with this one.
 
 ## Usage
 
